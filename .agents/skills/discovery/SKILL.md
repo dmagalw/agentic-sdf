@@ -24,3 +24,4 @@ Discovery establishes a clear, non-technical north star for the project or repos
 4. **Round 2 (and brief follow-ups only if needed):** Use the research findings to challenge **Unique Value / Differentiator** and lock in **Non-goals**, skipping anything already settled. Confirm any emerging domain terms in one sentence each.
 5. **Confirm before locking in.** Present a concise summary of the sections and captured terms. Wait for the user to confirm or correct it.
 6. **Write only `VISION.md` and `GLOSSARY.md` at the repository root** using [templates.md](references/templates.md) and `.agents/skills/communicate/SKILL.md`. Keep `GLOSSARY.md` plain-language and free of implementation details.
+7. **Suggest the next step.** Tell the user the next step is the `personas` skill to identify and confirm user roles (or skip `personas` and go straight to `roadmap` or `spec` if only one user exists).
